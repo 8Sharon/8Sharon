@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sharon Njeri
 
-### 💻 Software Engineer | Backend Development | Cloud & DevOps | AI Engineering
+### 💻 Software Engineer | UI/UX design| Backend Development | Cloud & DevOps | AI Engineering
 
 I'm a Software Engineer with hands on experience in building reliable, scalable, and maintainable software applications. I have hands-on skills in application development, API integration, containerization, and collaborative software engineering workflows.
 
