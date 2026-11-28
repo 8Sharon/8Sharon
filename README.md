@@ -1,14 +1,14 @@
 # 👋 Hi, I'm Sharon Njeri
 
-### 💻 Software Engineer | UI/UX design| Backend Development | Cloud & DevOps | AI Engineering
+### 💻 Software Engineer | UI/UX Design | Backend Development | Cloud & DevOps | AI Engineering
 
-I'm a Software Engineer with hands on experience in building reliable, scalable, and maintainable software applications. I have hands-on skills in application development, API integration, containerization, and collaborative software engineering workflows.
+I'm a Software Engineer with hands-on experience in building reliable, scalable, and maintainable software applications. I have hands-on skills in application development, API integration, containerization, and collaborative software engineering workflows.
 
 I enjoy solving real-world problems through clean code, efficient system design, and practical engineering solutions.
 
 ## 🚀 About Me
-- 💼 **Software Engineer Intern at Kenya Space Agency:** Developed features, integrated APIs, and optimized Docker Compose setups for containerized development and deployment.
-- 🎓 **Education:**  B.Sc. in Informatics at **Murang'a University of Technology**.
+- 💼 **Software Engineer Intern at Kenya Space Agency:** Developed features, UI/UX design, integrated APIs, and optimized Docker Compose setups for containerized development and deployment.
+- 🎓 **Education:** B.Sc. in Informatics at **Murang'a University of Technology**.
 - 💻 **Core Focus:** Backend Development, REST API Integration, Containerization (Docker, Kubernetes), and DevOps Workflow.
 - 📜 **Certifications:** Huawei Certified Cloud Developer Associate in AI (HCCDA-AI).
 
@@ -26,6 +26,14 @@ I enjoy solving real-world problems through clean code, efficient system design,
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+
+### 🎨 UI/UX Design
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+- User interface (UI) design and prototyping
+- User experience (UX) workflows and usability optimization
+- Designing intuitive dashboards and clean, accessible interfaces
 
 ### ⚙️ Backend & Web Development
 
@@ -71,7 +79,7 @@ I enjoy solving real-world problems through clean code, efficient system design,
 ## 🛠 Featured Engineering Projects
 
 - **🛸 DIRA - Dynamic Integrated Resources for Astrodynamics:** Developed application features, customized Docker Compose configurations to streamline local development, and integrated software modules.
-- **📡 DataHub - Platform:** Contributed to building and organizing platform components, optimizing user interface elements, and supporting system maintainability and integration.
+- **📡 DataHub - Platform:** Designed the UI using Figma, contributed to building and organizing platform components, optimized user interface elements, and supported system maintainability and integration.
 
 ---
 
@@ -79,7 +87,6 @@ I enjoy solving real-world problems through clean code, efficient system design,
 
 I believe great software engineering goes beyond writing code. It involves understanding problems, designing effective solutions, building maintainable systems, and continuously improving through collaboration and learning.
 
-I'm focused on developing software that is reliable, scalable, secure, and capable of solving meaningful real-world problems.
 
 ---
 
